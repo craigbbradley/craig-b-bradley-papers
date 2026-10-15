@@ -3,3 +3,9 @@
 .ipynb_checkpoints/
 __pycache__/
 .venv/
+
+# Private work in progress (drafts, ledgers) until ready to publish
+wip/
+
+# Licensed Bible text (The Lockman Foundation, not for public distribution). Never commit.
+bibles/NASB1995/
