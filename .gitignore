@@ -9,3 +9,20 @@ wip/
 
 # Licensed Bible text (The Lockman Foundation, not for public distribution). Never commit.
 bibles/NASB1995/
+
+# Superseded versions, applied reviews, and scratch files. Private.
+archive/
+
+# Copyrighted sources held for private study. Never commit; cite them instead.
+sources/Dictionary-of-Deities-and-Demons-in-the-Bible*.pdf
+sources/Dictionary_of_Deities_and_Demons_DDD_text.txt
+sources/Rillera_Lamb_of_the_Free/
+sources/The_Battle_for_the_Bibles_Truth.pdf
+sources/Woven_Torah/
+
+# Microsoft Core Fonts may be redistributed only as the original installers (fonts/installers/).
+tools/pdf-build/fonts/Arial*.TTF
+tools/pdf-build/fonts/Georgia*.TTF
+
+# Claude session outputs awaiting review (for example, unpublished PDFs). Private.
+Claude outputs/
