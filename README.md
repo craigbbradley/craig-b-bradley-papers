@@ -7,7 +7,7 @@ Craig B. Bradley's paper series on the family as the root pattern of Scripture, 
 | Folder | What it holds | Published |
 | --- | --- | --- |
 | `papers/` | Released papers, Markdown and PDF, with their figures in `papers/assets/` | Yes |
-| `outlines/` | Ideas for future papers, captured before drafting | Yes, once committed |
+| `reference/` | The ontology and the logical proposition chain the papers rest on | Yes |
 | `sources/` | Annotated source lists (`Sources_and_References.md`, the eighth-day catalog) and copyrighted sources held for private study | The lists only; the copyrighted files are gitignored |
 | `bibles/` | Local Bible texts, one verse per line, and `bible.py` for lookups | The AAB only; the NASB 1995 is gitignored |
 | `tools/pdf-build/` | The PDF build in the house style | Yes, except the Microsoft font files |
@@ -25,3 +25,14 @@ Craig B. Bradley's paper series on the family as the root pattern of Scripture, 
 ## Inside `archive/`
 
 One folder per work (for example, `family-root-pattern/`, `ontology/`, `theological-history-register/`), plus `reviews/` for review files whose findings are applied, `figures/` for replaced figures, and `scratch/` for old build scripts. When a file is replaced, save the old version to its work's folder here.
+
+## What is not here
+
+Drafts in progress, superseded versions, unpublished outlines, copyrighted
+sources held for private study, and the licensed NASB 1995 text are all kept
+in a private repository,
+[bible-work-private](https://github.com/craigbbradley/bible-work-private),
+under `papers/`. The `.gitignore` in this repository lists exactly what that
+covers.
+
+Published work appears here. Nothing else does.

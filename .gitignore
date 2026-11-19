@@ -4,8 +4,12 @@
 __pycache__/
 .venv/
 
-# Private work in progress (drafts, ledgers) until ready to publish
+# Private work in progress (drafts, ledgers) until ready to publish.
+# The published reference documents live in reference/, not here.
 wip/
+
+# Unpublished outlines. Private.
+outlines/
 
 # Licensed Bible text (The Lockman Foundation, not for public distribution). Never commit.
 bibles/NASB1995/
@@ -14,6 +18,9 @@ bibles/NASB1995/
 archive/
 
 # Copyrighted sources held for private study. Never commit; cite them instead.
+# Only the .md catalogs in sources/ are public; every document is private.
+sources/*.pdf
+sources/*.PDF
 sources/Dictionary-of-Deities-and-Demons-in-the-Bible*.pdf
 sources/Dictionary_of_Deities_and_Demons_DDD_text.txt
 sources/Rillera_Lamb_of_the_Free/
@@ -26,3 +33,6 @@ tools/pdf-build/fonts/Georgia*.TTF
 
 # Claude session outputs awaiting review (for example, unpublished PDFs). Private.
 Claude outputs/
+
+# Everything ignored here is mirrored in the private repository:
+# https://github.com/craigbbradley/bible-work-private
