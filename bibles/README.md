@@ -4,7 +4,7 @@ Two translations, stored one verse per line so any passage can be looked up with
 
 | Folder | Translation | Source | Status |
 | :---- | :---- | :---- | :---- |
-| `AAB/` | Accessible Ancients Bible | Free Use Bible API, `/api/AAB/complete.json`, downloaded 15 October 2026 | Public domain. Re-download when the AAB changes. |
+| `AAB/` | Accessible Ancients Bible | The USX files in [HelloAOLab/bible-translations](https://github.com/HelloAOLab/bible-translations) (`translations/AAB/`), built from `main` at v0.29 (PR #33, 22 November 2026) | Public domain. Rebuild when the AAB changes. |
 | `NASB1995/` | New American Standard Bible 1995 | The Lockman Foundation master file `NASB95bn-num06-10-25.txt` (text with footnotes and cross-references), kept in `NASB1995/source/` | Copyright The Lockman Foundation, marked "Not for public distribution." Kept out of git; never publish or share these files. |
 
 ## Looking up a passage
@@ -31,6 +31,13 @@ Every file is tab-separated with a header row. The `ref` column is `USFM C:V` (`
 Psalm titles are not numbered verses in either file; they sit in the headings file before verse 1. The NASB's bracketed verses (Acts 8:37, Romans 16:24) keep their brackets.
 
 ## Rebuilding
+
+`build/usx_to_tsv.py` regenerates the AAB files from the USX in a clone of the translations repository. The Free Use Bible API can lag behind a merge, so build from the repository:
+
+```
+git clone https://github.com/HelloAOLab/bible-translations.git /tmp/bt
+python3 build/usx_to_tsv.py /tmp/bt/translations/AAB AAB
+```
 
 `build/convert.py` regenerates every TSV from the NASB master file and the AAB `complete.json`:
 

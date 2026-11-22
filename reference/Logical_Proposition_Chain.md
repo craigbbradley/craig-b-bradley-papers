@@ -233,10 +233,10 @@ Status: Inference. Depends on: P5, P32, P33, P35, P65.
 Support: Gen 3; 6:1–4; Deut 32:8; Ps 82; Ezek 28:15.
 Defeated if: Scripture is shown to count the stages as unrelated revolts under different heads.
 
-**P66. A prophet is a messenger who has stood in God's council and brings the Head's word to His household.**
+**P66. A prophet is a messenger who brings the Head's word to His household. Some prophets are shown standing in God's council when they receive it; Scripture does not say that every prophet did.**
 Status: Observed. Depends on: P32.
-Support: Jer 23:18, 22; 1 Kgs 22:19–22; Isa 6:1–8; Amos 3:7; Ontology section 4, Divine council and prophecy.
-Defeated if: the prophet's word is shown to come from somewhere other than the Head and His council.
+Support: Jer 23:18, 22; 1 Kgs 22:19–22; Isa 6:1–8; Amos 3:7; God speaks to prophets in visions and dreams, to Moses face to face (Num 12:6–8; Heb 1:1); Ontology section 4, Divine council and prophecy.
+Defeated if: the prophet's word is shown to come from somewhere other than the Head.
 
 **P80. The angel of YHWH is the Son, appearing before the incarnation among the heavenly household and over it, while remaining God; whether He took a created heavenly nature in doing so is not disclosed.**
 Status: Derived (the identification); Not disclosed (a heavenly nature). Depends on: P2, P10, P32, P75.
@@ -290,9 +290,9 @@ Defeated if: (a) Scripture is shown to deny God's foreknowledge or the reality o
 
 ## F. The Rival
 
-**P41. Sin, inward in desire and intent or outward in deed, aligns a person with the rival. Defiant sin is a clear act of the will; unintentional sin is not always one, yet it is still sin and no excuse, since much of it could have been prevented by seeking out what is right. For one outside the Father's body, the Father counts him to the rival and hands him over; for a member of the body, the Head decides what follows (P48).**
+**P41. Sin, inward in desire and intent or outward in deed, aligns a person with the rival. Defiant sin is a clear act of the will; unintentional sin is not always one, yet it is still sin and no excuse, since much of it could have been prevented by seeking out what is right; it leaves the person liable, owing amends that confession and reparation settle. One to whom a law was never given is not charged with breaking it, though he answers for what he knows. For one outside the Father's body, the Father counts him to the rival and hands him over; for a member of the body, the Head decides what follows (P48).**
 Status: Observed (that sin aligns with the rival); Derived (that the Father counts the sinner outside His body to the rival and hands him over, since no one enters or leaves a house by his own wish, P16). Depends on: P16, P20 (the ethical-source sense), P33, P74.
-Support: "God gave them over" (Rom 1:24, 26, 28); Matt 5:28; Jas 1:14–15; John 8:34, 44; Rom 6:16; Num 15:27–31; Lev 4:2; 5:17; Ps 19:12; Hos 4:6.
+Support: "God gave them over" (Rom 1:24, 26, 28); Matt 5:28; Jas 1:14–15; John 8:34, 44; Rom 6:16; Num 15:27–31; Lev 4:2; 5:5, 17–19; Ps 19:12; Hos 4:6; Rom 4:15; 5:13; 1:20; 2:12–15.
 Defeated if: alignment with the rival is shown to arise apart from a person's own sin.
 
 **P42. No act of sin is hidden from the Father, and He will bring every hidden thing to light; His judgment of allegiance, not human observation, decides a person's standing, and His decision is recorded in His household register, the book of life, to which no one else has access.**

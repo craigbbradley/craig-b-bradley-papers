@@ -276,16 +276,16 @@ LEV 3:1	heading	Laws for Well-Being Offerings
 LEV 4:1	heading	Laws for Purification Offerings
 LEV 5:1	heading	Sins Requiring a Purification Offering
 LEV 5:14	heading	Laws for Reparation Offerings
-LEV 6:1	heading	Sins Requiring a Restitution offering
+LEV 6:1	heading	Sins Requiring a Reparation Offering
 LEV 6:8	heading	The Ascension Offering
 LEV 6:14	heading	The Grain Offering
 LEV 6:24	heading	The Purification Offering
-LEV 7:1	heading	The Restitution offering
+LEV 7:1	heading	The Reparation Offering
 LEV 7:11	heading	The Well-Being Offering
 LEV 7:22	heading	Fat and Blood Forbidden
 LEV 7:28	heading	The Priests’ Portion
 LEV 8:1	heading	Moses Consecrates Aaron and His Sons
-LEV 8:14	heading	The Priests’ Purification offering
+LEV 8:14	heading	The Priests’ Purification Offering
 LEV 8:18	heading	The Priests’ Ascension Offering
 LEV 8:22	heading	The Ram of Ordination
 LEV 9:1	heading	Aaron’s First Offerings
@@ -1627,19 +1627,19 @@ PRO 29:1	heading	The Flourishing of the Righteous
 PRO 30:1	heading	The Words of Agur
 PRO 31:1	heading	The Sayings for King Lemuel
 PRO 31:10	heading	The Virtues of a Noble Woman
-ECC 1:1	heading	Everything Is Futile
+ECC 1:1	heading	Everything Is Vapor
 ECC 1:12	heading	With Wisdom Comes Sorrow
-ECC 2:1	heading	The Futility of Pleasure
+ECC 2:1	heading	Pleasure Is Vapor
 ECC 2:12	heading	The Wise and the Foolish
-ECC 2:18	heading	The Futility of Work
+ECC 2:18	heading	Work Is Vapor
 ECC 3:1	heading	To Everything There Is a Season
 ECC 3:9	heading	God’s Works Remain Forever
 ECC 3:16	heading	From Dust to Dust
 ECC 4:1	heading	The Evil of Oppression
-ECC 4:13	heading	The Futility of Power
+ECC 4:13	heading	Power Is Vapor
 ECC 5:1	heading	Approaching God with Awe
-ECC 5:8	heading	The Futility of Wealth
-ECC 6:1	heading	The Futility of Life
+ECC 5:8	heading	Wealth Is Vapor
+ECC 6:1	heading	Life Is Vapor
 ECC 7:1	heading	The Value of Wisdom
 ECC 7:15	heading	The Limits of Human Wisdom
 ECC 8:1	heading	Obey the King
@@ -1655,6 +1655,8 @@ ECC 12:1	heading	Remember Your Creator
 ECC 12:9	heading	The Whole Duty of Man
 SNG 1:1	heading	The Bride Confesses Her Love
 SNG 1:2	heading	The Bride
+SNG 1:5	heading	The Friends
+SNG 1:5	heading	The Bride
 SNG 1:8	heading	The Friends
 SNG 1:9	heading	The Bridegroom
 SNG 1:11	heading	The Friends
@@ -1676,6 +1678,7 @@ SNG 4:1	heading	The Bridegroom
 SNG 4:16	heading	The Bride
 SNG 5:1	heading	The Bride and Her Beloved
 SNG 5:1	heading	The Bridegroom
+SNG 5:2	heading	The Friends
 SNG 5:2	heading	The Bride
 SNG 5:9	heading	The Friends
 SNG 5:10	heading	The Bride
@@ -1686,9 +1689,12 @@ SNG 6:4	heading	The Bridegroom
 SNG 6:10	heading	The Friends
 SNG 6:11	heading	The Bridegroom
 SNG 6:13	heading	The Friends
+SNG 7:1	heading	The Bridegroom
 SNG 7:1	heading	Admiration by the Bridegroom
+SNG 7:10	heading	The Bride
 SNG 8:1	heading	Longing for Her Beloved
 SNG 8:5	heading	The Friends
+SNG 8:6	heading	The Bride
 SNG 8:8	heading	The Friends
 SNG 8:10	heading	The Bride
 SNG 8:13	heading	The Bridegroom
@@ -1797,6 +1803,7 @@ ISA 56:1	heading	Salvation for Foreigners
 ISA 56:9	heading	Israel’s Sinful Leaders
 ISA 57:1	heading	The Blessed Death of the Righteous
 ISA 57:3	heading	God Condemns Idolatry
+ISA 57:14	heading	Healing for the Repentant
 ISA 58:1	heading	True Fasts and Sabbaths
 ISA 59:1	heading	Sin Separates Us from God
 ISA 59:18	heading	The Covenant of the Redeemer
@@ -2815,7 +2822,7 @@ ROM 2:1	heading	God’s Righteous Judgment
 ROM 2:17	heading	The Jews and the Law
 ROM 3:1	heading	God Remains Faithful
 ROM 3:9	heading	There Is No One Righteous
-ROM 3:21	heading	Righteousness through Faith in Christ
+ROM 3:21	heading	Righteousness through the Faithfulness of Christ
 ROM 4:1	heading	Abraham Justified by Faith
 ROM 4:13	heading	Abraham Receives the Promise
 ROM 5:1	heading	The Triumph of Faith
@@ -2967,7 +2974,7 @@ PHP 2:1	heading	One in Christ
 PHP 2:5	heading	The Mind of Christ
 PHP 2:12	heading	Lights in the World
 PHP 2:19	heading	Timothy and Epaphroditus
-PHP 3:1	heading	Righteousness through Faith in Christ
+PHP 3:1	heading	Righteousness through the Faithfulness of Christ
 PHP 3:12	heading	Pressing on toward the Goal
 PHP 3:17	heading	Citizenship in Heaven
 PHP 4:1	heading	Rejoice in the Lord
@@ -2979,7 +2986,7 @@ COL 1:15	heading	The Supremacy of the Son
 COL 1:24	heading	Paul’s Suffering for the Church
 COL 2:1	heading	Absent in Body, Present in Spirit
 COL 2:6	heading	Alive with Christ
-COL 3:1	heading	Put On the New Self
+COL 3:1	heading	Put On the New Man
 COL 3:18	heading	Christian Households
 COL 3:22	heading	Serving with Honor
 COL 4:1	heading	Prayerful Speech and Actions
