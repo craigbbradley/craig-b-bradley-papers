@@ -36,3 +36,7 @@ Claude outputs/
 
 # Everything ignored here is mirrored in the private repository:
 # https://github.com/craigbbradley/bible-work-private
+
+# wip/ now lives in bible-work-private/papers/wip; Papers/wip is a link to it.
+# A trailing slash does not match a link, so ignore the name itself too.
+/wip
