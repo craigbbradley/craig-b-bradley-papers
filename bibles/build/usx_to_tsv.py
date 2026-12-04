@@ -12,7 +12,9 @@ for code in order:
     for n in re.finditer(r'<note style="f"[^>]*>(.*?)</note>',t,re.S):
         fr=re.search(r'<char style="fr"[^>]*>(.*?)</char>',n.group(1),re.S).group(1).strip()
         body=re.sub(r'<char style="fr"[^>]*>.*?</char>','',n.group(1),flags=re.S)
-        an.append((f"{oc} {fr.split()[0].rstrip('.')}",cw(re.sub(r'<[^>]+>','',body))))
+        cv=fr.split()[0].rstrip('.')
+        if cv.endswith(':0'): cv=cv[:-1]+'1'   # psalm-title notes go with verse 1, beside the title
+        an.append((f"{oc} {cv}",cw(re.sub(r'<[^>]+>','',body))))
     t2=re.sub(r'<note .*?</note>','',t,flags=re.S)
     pend=[]; cur=None; buf=[]
     for m in re.finditer(r'<para style="(s1|s2|d)"[^>]*>((?:(?!<verse)(?!</para>).)*)</para>|<verse number="[^"]*" style="v" sid="([^"]+)"/>|<verse eid="[^"]+"/>|<para style="[^"]*"\s*/>|<para [^>]*>|</para>|([^<]+)|<[^>]+>',t2,re.S):
